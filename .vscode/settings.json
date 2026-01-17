@@ -1,0 +1,22 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/home/falcon/.espressif/v5.5.2/esp-idf/v5.5.2/esp-idf",
+  "idf.pythonInstallPath": "/home/falcon/.espressif/python_env/idf5.5_py3.11_env/bin/python3",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.port": "/dev/ttyACM0",
+  "idf.toolsPath": "/home/falcon/.espressif",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "/home/falcon/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/share/openocd/scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "/home/falcon/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/media/falcon/books/esp-idf_codium_projects/oled_display/oled_test/build"
+  ],
+  "idf.flashType": "UART"
+}
